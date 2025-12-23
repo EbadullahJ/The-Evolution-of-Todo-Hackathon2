@@ -40,7 +40,7 @@ The Evolution of Todo is a five-phase hackathon project where students act as Pr
 
 For detailed project instructions, planning notes, and resources, refer to the official Hackathon #2 document:  
 
-[Hackathon #2](https://docs.google.com/document/d/1KHxeDNnqG9uew-rEabQc5H8u3VmEN3OaJ_A1ZVVr9vY/)
+[View Hackathon #2](https://docs.google.com/document/d/1KHxeDNnqG9uew-rEabQc5H8u3VmEN3OaJ_A1ZVVr9vY/)
 
 ---
 ## Next Steps
